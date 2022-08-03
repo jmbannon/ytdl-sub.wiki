@@ -24,5 +24,5 @@ Music Videos/Concerts in Kodi
 There is a lack of open-source tools to download media _and_ generate metadata to play it in these players. Most solutions involve using multiple tools or bash scripts to achieve this. `ytdl-sub` aims to consolidate all of this logic into a single easy-to-use application that can run automatically once configured.
 
 ## Wait, you're downloading videos that you can stream for free?
-Yes. We believe it is important to download what you like because there is no guarantee it will stay online forever. We also believe it is important to download it in such a way that it is easy to consume. Most solutions today force you to watch/listen to your downloaded content via file system or web browser. `ytdl-sub` aims to format download content for the any media player.
+Yes. We believe it is important to download what you like because there is no guarantee it will stay online forever. We also believe it is important to download it in such a way that it is easy to consume. Most solutions today force you to watch/listen to your downloaded content via file system or web browser. `ytdl-sub` aims to format downloaded content for any media player.
 
