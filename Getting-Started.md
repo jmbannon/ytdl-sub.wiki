@@ -10,7 +10,7 @@ First and foremost, `ytdl-sub` is a command-line tool. There is some prerequisit
 
 ## Installation
 Installing `ytdl-sub` via docker-compose is the recommended way because:
-- You can easily create a cron job to automatically download new videos from YouTube channels, playlist, SoundCloud artists, etc
+- You can easily create a cron job to automatically download new videos from YouTube channels, playlists, SoundCloud artists, etc
 - Handles installing all dependencies (Python 3.10+, ffmpeg, etc)
 
 
