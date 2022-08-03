@@ -67,3 +67,22 @@ cd
 # Add colors to ls
 alias ls='ls --color=auto'
 ```
+
+## Understanding How ytdl-sub Works
+### Configuration
+`ytdl-sub` uses two types of YAML files: `config.yaml` and `subscriptions.yaml`. The config file defines what we call `presets` which can be thought of as a template for how you want downloaded media and metadata to look like. The subscriptions file defines things we want to recurrently download, like YouTube channels, playlists, or SoundCloud artists.
+
+Subscription files aren't necessarily required. You can perform a download on the command-line using the `dl` arg. This is ideal for downloading a single video or one-time things, like a playlist from a deceased artist.
+
+### Downloading and Processing
+In the config file, a `working_directory` must be defined. This is where `ytdl-sub` will initially download metadata and media files via yt-dlp. Once downloaded, it will process each media file using the specified `preset`, which can do a number of things including:
+- Renaming the media and thumbnail files
+- Add metadata to an audio file
+- Embed chapters into a video file
+- Moving it to a specified output directory
+- Generate an NFO file for each media file
+
+We operate in the `working_directory` until all processing is complete, and the media files are ready to be moved to the `output_directory`. This helps prevent file _pollution_ in case an error occurs. 
+
+### Dry Run
+As mentioned above, there is a learning curve to `ytdl-sub`. A lot of effort has been put in to creating a `--dry-run` flag which will simulate what your output files and metadata will look like without downloading (almost) anything. It is encouraged to use this flag to test any new changes to your `config.yaml`.
