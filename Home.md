@@ -19,6 +19,8 @@ Music Videos/Concerts in Jellyfin
 Music Videos/Concerts in Kodi
 ![kodi](https://user-images.githubusercontent.com/10107080/182677268-d1bf2ff0-9b9c-4a04-98ec-443a67ada734.png)
 
+SoundCloud Albums and Singles in MusicBee
+![sc_mb](https://user-images.githubusercontent.com/10107080/182685415-06adf477-3dd3-475d-bbcd-53b0152b9f0a.PNG)
 
 ## Why ytdl-sub?
 There is a lack of open-source tools to download media _and_ generate metadata to play it in these players. Most solutions involve using multiple tools or bash scripts to achieve this. `ytdl-sub` aims to consolidate all of this logic into a single easy-to-use application that can run automatically once configured.
