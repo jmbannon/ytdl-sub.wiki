@@ -60,7 +60,7 @@ docker exec -u abc -it ytdl-sub /bin/bash
 ### Improving the console experience
 When you first enter the console, you will notice you arrive in the root directory. Also, when you `ls`, there are no colors! Let's fix both of these issues by creating `/config/.bashrc`:
 
-```commandline
+```bash
 # Enter /config directory when logging in
 cd
 
