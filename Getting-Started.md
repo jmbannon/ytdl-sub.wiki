@@ -55,4 +55,15 @@ Once your `ytdl-sub` container is running, access its console using the followin
 docker exec -u abc -it ytdl-sub /bin/bash
 ```
 
-`abc` is the name of the user created in the container with the `PUID`/`GUID`  permissions.
+`abc` is the name of the user created in the container with the `PUID`/`GUID`  permissions. Exclude the `-u abc` portion of the command if you want to access the console as `root`.
+
+### Improving the console experience
+When you first enter the console, you will notice you arrive in the root directory. Also, when you `ls`, there are no colors! Let's fix both of these issues by creating `/config/.bashrc`:
+
+```commandline
+# Enter /config directory when logging in/
+cd
+
+# Add colors to ls
+alias ls='ls --color=auto'
+```
