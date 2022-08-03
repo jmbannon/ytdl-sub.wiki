@@ -1,4 +1,4 @@
-First and foremost, `ytdl-sub` is a command-line tool. There is a small learning curve and requires some prerequisites before you can use it to its full potential.
+First and foremost, `ytdl-sub` is a command-line tool. There is some prerequisites and a small learning curve before you can use it to its full potential.
 
 ## Prerequisites
 - Have a hosted media player/server
