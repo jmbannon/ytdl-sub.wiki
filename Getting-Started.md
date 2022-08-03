@@ -7,6 +7,7 @@ First and foremost, `ytdl-sub` is a command-line tool. There is some prerequisit
   - Audio file metadata (id3v2.4, ogg, flac, etc)
 - Can use `nano` or `vim` to edit config files via command-line
 - Can run a Docker image (preferably using docker-compose)
+- Not required, but is useful to know how ytdl(p) works
 
 ## Installation
 Installing `ytdl-sub` via docker is the recommended way because:
