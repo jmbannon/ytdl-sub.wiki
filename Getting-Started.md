@@ -4,7 +4,7 @@ First and foremost, `ytdl-sub` is a command-line tool. There is some prerequisit
 - Have a hosted media player/server
 - Understand how media players/servers scrape local files
   - NFO files for Kodi/Jellyfin videos
-  - audio file metadata (id3v2.4, ogg, flac, etc)
+  - Audio file metadata (id3v2.4, ogg, flac, etc)
 - Can use `nano` or `vim` to edit config files via command-line
 - Can run a Docker image (preferably using docker-compose)
 
