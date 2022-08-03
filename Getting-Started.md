@@ -5,8 +5,8 @@ First and foremost, `ytdl-sub` is a command-line tool. There is some prerequisit
 - Understand how media players/servers scrape local files
   - NFO files for Kodi/Jellyfin videos
   - Audio file metadata (id3v2.4, ogg, flac, etc)
-- Can use `nano` or `vim` to edit config files via command-line
-- Can run a Docker image (preferably using docker-compose)
+- Comfortable using the command-line, can use `nano` or `vim` to edit config files
+- Can run a Docker image and access its container's console
 - Not required, but is useful to know how ytdl(p) works
 
 ## Installation
@@ -49,3 +49,10 @@ docker run -d \
     ghcr.io/jmbannon/ytdl-sub:latest
 ```
 
+## Accessing the command-line
+Once your `ytdl-sub` container is running, access its console using the following command:
+```commmandline
+docker exec -u abc -it ytdl-sub /bin/bash
+```
+
+`abc` is the name of the user created in the container with the `PUID`/`GUID`  permissions.
