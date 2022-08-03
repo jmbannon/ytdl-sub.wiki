@@ -10,8 +10,14 @@ and prepares it for your favorite media player
 [Emby](https://github.com/plexinc/pms-docker),
 modern music players).
 
+![jellyfin](https://user-images.githubusercontent.com/10107080/182677243-b4184e51-9780-4094-bd40-ea4ff58555d0.PNG)
+![jelly_mv](https://user-images.githubusercontent.com/10107080/182677256-43aeb029-0c3f-4648-9fd2-352b9666b262.PNG)
+![kodi](https://user-images.githubusercontent.com/10107080/182677268-d1bf2ff0-9b9c-4a04-98ec-443a67ada734.png)
+
+
 ## Why ytdl-sub?
 There is a lack of open-source tools to download media _and_ generate metadata to play it in these players. Most solutions involve using multiple tools or bash scripts to achieve this. `ytdl-sub` aims to consolidate all of this logic into a single easy-to-use application that can run automatically once configured.
 
 ## Wait, you're downloading videos that you can stream for free?
 Yes. We believe it is important to download what you like because there is no guarantee it will stay online forever. We also believe it is important to download it in such a way that it is easy to consume. Most solutions today force you to watch/listen to your downloaded content via file system or web browser. `ytdl-sub` aims to format download content for the any media player.
+
