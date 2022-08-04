@@ -1,1 +1,1 @@
-Welcome to the `ytdl-sub` wiki! The GitHub wiki is dedicated for in-depth guides on how to use `ytdl-sub`. For config documentation, refer to the [readthedocs](https://ytdl-sub.readthedocs.io/en/latest/) page.
+Welcome to the `ytdl-sub` wiki! The GitHub wiki is dedicated for our walk-through on learning how to use `ytdl-sub`. See the side-bar to get started. For YAML config documentation, refer to the [readthedocs](https://ytdl-sub.readthedocs.io/en/latest/) page.
