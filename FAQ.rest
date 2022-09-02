@@ -1,0 +1,27 @@
+FAQ
+===
+
+Since ytdl-sub is relatively new to the public, there has not been many question asked yet. We will update this as
+more questions get asked.
+
+.. contents:: Frequently Asked Questions
+  :depth: 3
+
+How do I...
+-----------
+
+...download age-restricted YouTube videos?
+''''''''''''''''''''''''''''''''''''''''''
+See
+`ytdls recommended way <https://github.com/ytdl-org/youtube-dl#how-do-i-pass-cookies-to-youtube-dl>`_
+to download your YouTube cookie, then add it to your
+`ytdl options <https://ytdl-sub.readthedocs.io/en/latest/config.html#ytdl-options>`_ section of your config:
+
+.. code-block:: yaml
+
+   ytdl_options:
+     cookiefile: "/path/to/cookies/file.txt"
+
+...automate my downloads?
+'''''''''''''''''''''''''
+`This part of the wiki <https://github.com/jmbannon/ytdl-sub/wiki/7.-Automate-Downloading-New-Content-Using-Your-Configs>`_ shows how to set up ``ytdl-sub`` to run in a cron job within Docker.
