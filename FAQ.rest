@@ -29,8 +29,8 @@ to download your YouTube cookie, then add it to your
 There is a bug where...
 -----------------------
 
-...date_range is not downloading older videos after I changed the duration
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+...date_range is not downloading older videos after I changed the range
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 Your preset most likely has ``break_on_existing`` set to True, which will stop downloading additional metadata/videos if the video exists in your download archive. Set the following in your config to skip downloading videos that exist instead of stopping altogether.
 
 .. code-block:: yaml
