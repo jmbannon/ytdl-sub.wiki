@@ -25,3 +25,15 @@ to download your YouTube cookie, then add it to your
 ...automate my downloads?
 '''''''''''''''''''''''''
 `This part of the wiki <https://github.com/jmbannon/ytdl-sub/wiki/7.-Automate-Downloading-New-Content-Using-Your-Configs>`_ shows how to set up ``ytdl-sub`` to run in a cron job within Docker.
+
+There is a bug where...
+-----------------------
+
+...date_range is not downloading older videos after I changed the duration
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+Your preset most likely has ``break_on_existing`` set to True, which will stop downloading additional metadata/videos if the video exists in your download archive. Set the following in your config to skip downloading videos that exist instead of stopping altogether. After your download your new date_range duration, re-enable ``break_on_existing`` to speed up successive downloads.
+
+.. code-block:: yaml
+
+   ytdl_options:
+     break_on_existing: False
