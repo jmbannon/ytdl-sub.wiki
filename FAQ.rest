@@ -39,3 +39,15 @@ Your preset most likely has ``break_on_existing`` set to True, which will stop d
      break_on_existing: False
 
 After your download your new date_range duration, re-enable ``break_on_existing`` to speed up successive downloads.
+
+...it is downloading non-English title and description metadata
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+Most likely the video has a non-English language set to its 'native' language. You can tell yt-dlp to explicitly download English metadata using
+
+.. code-block:: yaml
+
+   ytdl_options:
+     extractor_args:
+       youtube:
+         lang:
+           - "en"
