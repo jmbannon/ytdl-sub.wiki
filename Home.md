@@ -1,3 +1,3 @@
-# GITHUB WIKI IS NOW DEPPRECATED
+# GITHUB WIKI IS NOW DEPRECATED
 
-Refer to the [readthedocs](https://ytdl-sub.readthedocs.io/en/latest/) page.
+Refer to the [readthedocs](https://ytdl-sub.readthedocs.io/en/latest/) for all documentation going forward.
